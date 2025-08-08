@@ -38,7 +38,7 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
 ifneq ($(TARGET_HAS_LOW_RAM), true)
 PRODUCT_PACKAGES += Xpan
 PRODUCT_PACKAGES += privapp-permission-xpan.xml
-PRODUCT_PACKAGES += ChannelSoundingTestApp
+#PRODUCT_PACKAGES += ChannelSoundingTestApp
 PRODUCT_PACKAGES += com.android.bluetooth.channelsoundingtestapp.xml
 endif #TARGET_HAS_LOW_RAM
 
@@ -52,7 +52,7 @@ PRODUCT_PACKAGES += libqcomfm_jni
 PRODUCT_PACKAGES += libfmjni
 PRODUCT_PACKAGES += fm_helium
 PRODUCT_PACKAGES += libfm-hci
-PRODUCT_PACKAGES += FM2
+#PRODUCT_PACKAGES += FM2
 PRODUCT_PACKAGES += qcom.fmradio
 PRODUCT_BOOT_JARS += qcom.fmradio
 PRODUCT_PACKAGES += vendor.qti.hardware.fm@1.0
